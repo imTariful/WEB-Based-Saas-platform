@@ -31,7 +31,7 @@ HUBSPOT_API_KEY = os.environ.get('HUBSPOT_API_KEY', '')
 ZOHO_API_KEY = os.environ.get('ZOHO_API_KEY', '')
 
 # AI API
-GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY', 'AIzaSyCN5ZkBYvVK_wwbRRHkogVhN4ZvqT_bujg')
+GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY', '')
 GEMINI_API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key={GEMINI_API_KEY}"
 
 # Add CORS middleware
@@ -694,4 +694,5 @@ async def integrations_status():
     }
 
 if __name__ == "__main__":
+
     uvicorn.run(app, host="0.0.0.0", port=8001, reload=True)
